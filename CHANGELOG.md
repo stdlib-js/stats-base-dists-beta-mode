@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-27)
+## Unreleased (2026-11-29)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`07c385e`](https://github.com/stdlib-js/stdlib/commit/07c385eae1590d882248563e1a831a254059d4f4) - **refactor:** use `constants/float64/nan` in `stats/base/dists/beta/mode` [(#16975)](https://github.com/stdlib-js/stdlib/pull/16975) _(by Debojit Dey)_
 -   [`56850fb`](https://github.com/stdlib-js/stdlib/commit/56850fb23e4b6d856d83222890060fbcbe433c15) - **test:** migrate `stats/base/dists/beta/mode` to ULP-based assertions [(#14988)](https://github.com/stdlib-js/stdlib/pull/14988) _(by Philipp Burckhardt)_
 -   [`b5b7b4c`](https://github.com/stdlib-js/stdlib/commit/b5b7b4cf9937655b9167cb0145394c787f36faeb) - **refactor:** add `isnan` guards [(#13362)](https://github.com/stdlib-js/stdlib/pull/13362) _(by Philipp Burckhardt)_
 -   [`ca49ceb`](https://github.com/stdlib-js/stdlib/commit/ca49ceb1e17979e0ecb77bc50dedd14b7515b46f) - **refactor:** rename internal variable [(#13167)](https://github.com/stdlib-js/stdlib/pull/13167) _(by Philipp Burckhardt)_
@@ -29,8 +30,9 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
+-   Debojit Dey
 -   Harsh Yadav
 -   Philipp Burckhardt
 
